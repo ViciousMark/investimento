@@ -1,50 +1,29 @@
-# Welcome to your Expo app 👋
+# 💰 Simulador de Investimento
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Simulador de investimento com aplicação de juros compostos. O sistema calcula o valor total investido com e sem juros, com base no valor mensal aplicado, taxa de juros mensal e período desejado.
 
-## Get started
 
-1. Install dependencies
+## 📸 Prints das Telas
 
-   ```bash
-   npm install
-   ```
+### 🖥️ Tela Principal
+![Tela Principal](tela-inicial.png)
 
-2. Start the app
+### 📊 Resultado do Cálculo
+![Resultado](resultado.png)
 
-   ```bash
-   npx expo start
-   ```
+> As imagens acima estão localizadas na pasta `assets/` do projeto.
 
-In the output, you'll find options to open the app in a
+## ✨ Funcionalidades
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Inserção do valor do investimento mensal
+- Definição do período (em meses)
+- Definição da taxa de juros mensal (em %)
+- Cálculo do total investido **sem juros**
+- Cálculo do montante final **com juros compostos**
+- Exibição dos resultados em modal estilizado
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🧮 Fórmulas Utilizadas
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Montante sem juros:
+```text
+Montante = valorMensal × meses
